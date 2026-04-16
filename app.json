@@ -9,22 +9,34 @@
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
+      "backgroundColor": "d8cfc7"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.yourname.vacationplanner"
     },
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
+        "backgroundColor": "#d8cfc7",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
+      "package": "com.yourname.vacationplanner",
       "predictiveBackGestureEnabled": false
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    // "plugins": [
+    //   "expo-font"
+    // ],
+    "extra": {
+      "sbUrl":    "https://wcnnmgrrazzywlxirtbp.supabase.co",
+      "sbKey":    "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Indjbm5tZ3JyYXp6eXdseGlydGJwIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzM1MTEzNzIsImV4cCI6MjA4OTA4NzM3Mn0.5EpYiqOHcSKw6noVi7jar2NJqjGn8jQHKmbnPSFEC-g",
+      "sgKey":    "sb_publishable_rm4FOMUrO17e0DDJU5rBlA_Dn6iozbw",
+      "sgFrom":   "planner@yourdomain.com",
+      "sgName":   "Vacation Planner"
     }
   }
 }
